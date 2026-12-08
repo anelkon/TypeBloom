@@ -1,7 +1,9 @@
 
-# TypeBloom
+<p align="center">
+  <img src="typebloom-logo.png" alt="TypeBloom" width="600">
+</p>
 
-### Make your words come alive.
+
 
 Creative typography tools for DaVinci Resolve.
 
