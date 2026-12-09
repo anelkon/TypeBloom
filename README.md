@@ -170,7 +170,7 @@ Compatibility with Windows, the free edition of DaVinci Resolve and other Resolv
 
 ## Known Limitations
 
-- Undo/Redo may not reliably restore Word Group styling. This issue has been reported to Blackmagic Design.
+- Undo/Redo may not reliably restore Word Group styling. This issue has been reported directly to Blackmagic Design (support ticket #592286534). A resolution has not yet been confirmed.
 - Follower Opacity may appear twice in the Keyframe Editor, although it is controlled through a single Inspector control.
 - Individual Word Group Glow Softness is not animatable.
 - The Styled Text keyframe must remain enabled for Word Groups to function correctly.
