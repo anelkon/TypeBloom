@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="typebloom-logo.png" alt="TypeBloom" width="600">
 </p>
@@ -11,11 +10,11 @@ Turn ordinary subtitles into expressive, animated typography. Highlight individu
 
 Less complexity, more creativity.
 
-**[Download TypeBloom — Free](https://www.lenakonstantinidi.com/typebloom)**
+**[Download TypeBloom 2.0 — Free](https://www.lenakonstantinidi.com/typebloom)**
 
 ---
 
-## TypeBloom Studio
+## TypeBloom Studio 1.0
 
 ### Creative typography. Expressive motion.
 
@@ -34,13 +33,17 @@ Create expressive, animated titles without building complex Fusion compositions 
 
 All within a single native Text+ title clip.
 
-## TypeBloom Convert
+## TypeBloom Convert 2.0
 
 ### From subtitles to creative typography.
 
 Transform your existing subtitles into fully editable TypeBloom titles, ready to style and animate.
 
+Create titles using the default TypeBloom Studio template or your own personalised TypeBloom presets.
+
 - Convert selected subtitles or an entire subtitle track
+- Choose between the default TypeBloom Studio title and your own compatible TypeBloom presets
+- Reuse personalised titles from the Media Pool or Power Bins
 - Preserve original text, timing, duration and line breaks
 - Keep your original subtitle track intact
 - Create independent, editable TypeBloom titles
@@ -50,10 +53,10 @@ Transform your existing subtitles into fully editable TypeBloom titles, ready to
 
 ## Download
 
-The complete TypeBloom package includes:
+The complete TypeBloom 2.0 package includes:
 
-- TypeBloom Studio
-- TypeBloom Convert
+- TypeBloom Studio 1.0
+- TypeBloom Convert 2.0
 - Installation instructions
 - License terms
 
@@ -100,15 +103,36 @@ Launch TypeBloom Convert from Workspace → Scripts → TypeBloom Convert.
 1. Create or import your subtitles into your timeline.
 2. Launch TypeBloom Convert from Workspace → Scripts → TypeBloom Convert.
 3. Choose **Selected subtitles** or **All subtitles from track**.
-4. Choose **Create new Video Track** or **Use existing Video Track**.
-5. Check the number of subtitles to convert.
-6. Click **Convert to TypeBloom**.
+4. Under **Title Source**, choose **Default TypeBloom Studio** or **Selected Media Pool Title**.
+5. Choose **Create new Video Track** or **Use existing Video Track**.
+6. Check the number of subtitles to convert.
+7. Click **Convert to TypeBloom**.
 
 Your converted titles preserve the original subtitle text, timing, duration and line breaks. They are marked in purple when supported by DaVinci Resolve.
 
 Your original subtitle track remains intact.
 
-### 2. TypeBloom Studio
+### 2. Create and reuse your own TypeBloom presets
+
+Create personalised TypeBloom titles and reuse them across your projects.
+
+1. Add a TypeBloom Studio title to your timeline.
+2. Customise the typography, styling, animations and effects according to your preferences.
+3. Give your title a descriptive name using Inspector → File → Clip Name.
+4. Drag the customised title from your timeline into the Media Pool or a Power Bin.
+5. Select your saved title in the Media Pool.
+6. Launch TypeBloom Convert.
+7. Under **Title Source**, choose **Selected Media Pool Title**.
+8. Verify that the name of your selected preset appears below the Title Source menu.
+9. Convert your subtitles.
+
+Each converted subtitle becomes an independent, editable TypeBloom title based on your selected preset.
+
+Power Bins allow you to reuse your personal TypeBloom presets across projects within the same Project Library.
+
+**Note:** Selected Media Pool Title is designed for compatible TypeBloom Studio presets. Arbitrary third-party Fusion titles are not currently supported.
+
+### 3. TypeBloom Studio
 
 Select a converted TypeBloom title or add a new TypeBloom Studio title from the Effects Library.
 
@@ -164,7 +188,7 @@ Fine-tune your animations using DaVinci Resolve's native keyframe and curve edit
 
 ## Compatibility
 
-TypeBloom Studio 1.0 and TypeBloom Convert 1.0 have been tested together in DaVinci Resolve Studio 21.2.1 on macOS.
+TypeBloom Studio 1.0 and TypeBloom Convert 2.0 have been tested together in DaVinci Resolve Studio 21.2.1 on macOS (Apple Silicon).
 
 Compatibility with Windows, the free edition of DaVinci Resolve and other Resolve versions has not yet been verified.
 
@@ -174,17 +198,14 @@ Compatibility with Windows, the free edition of DaVinci Resolve and other Resolv
 - Follower Opacity may appear twice in the Keyframe Editor, although it is controlled through a single Inspector control.
 - Individual Word Group Glow Softness is not animatable.
 - The Styled Text keyframe must remain enabled for Word Groups to function correctly.
-- Apply Styling is required after editing the text to update Word Group styling.
+- Apply Styling is required after manually editing the text to update Word Group styling.
+- The Selected Media Pool Title option supports compatible TypeBloom Studio presets, not arbitrary third-party Fusion titles.
 
-Save your project before extensive styling or batch conversions.
+Save and back up your project before extensive styling or batch conversions.
 
 ## Changelog
 
-### Version 1.0
-
-Initial release of TypeBloom Studio and TypeBloom Convert.
-
-**TypeBloom Studio**
+### TypeBloom Studio — Version 1.0
 
 - Single native Text+ architecture.
 - Dynamic Word Groups with independent fonts, styles, colours, relative sizes and positioning.
@@ -196,13 +217,18 @@ Initial release of TypeBloom Studio and TypeBloom Convert.
 - Animated character opacity, positioning, shear, size and softness.
 - Native keyframe and curve editing directly from the Edit Page.
 
-**TypeBloom Convert**
+### TypeBloom Convert — Version 2.0
 
 - Conversion of selected subtitles or an entire subtitle track.
+- Title Source selection between Default TypeBloom Studio and Selected Media Pool Title.
+- Support for personalised TypeBloom Studio presets stored in the Media Pool or Power Bins.
+- Automatic display of the selected preset name.
+- Automatic application of styling during subtitle conversion.
 - Preservation of original text, timing, duration and line breaks.
 - Creation of independent, editable TypeBloom Studio titles.
 - Preservation of the original subtitle track.
 - Choice of an existing or newly created video track.
+- Automatic purple clip colour for converted titles when supported by DaVinci Resolve.
 
 ## License
 
