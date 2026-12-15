@@ -18,13 +18,13 @@ Less complexity, more creativity.
 ## See TypeBloom in action
 
 <p align="center">
-  <a href="https://youtu.be/HU1DKiHpPLM">
+  <a href="https://youtu.be/4KscpWmuSd8">
     <img src="TypeBloom-OG.webp" alt="Watch the TypeBloom presentation video" width="700">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/HU1DKiHpPLM">▶ Watch the presentation on YouTube</a>
+  <a href="https://youtu.be/4KscpWmuSd8">▶ Watch the presentation on YouTube</a>
 </p>
 
 ## Before & After
@@ -154,13 +154,13 @@ Launch TypeBloom Convert from Workspace → Scripts → TypeBloom Convert.
 Watch the video tutorial for a complete step-by-step demonstration of TypeBloom Convert and TypeBloom Studio.
 
 <p align="center">
-  <a href="https://youtu.be/2bqfIZr_YQY">
+  <a href="https://youtu.be/w7DbyftwD38">
     <img src="TypeBloom-OG.webp" alt="TypeBloom for DaVinci Resolve — Step-by-step video tutorial" width="700">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/2bqfIZr_YQY">▶ Watch the full tutorial on YouTube</a>
+  <a href="https://youtu.be/w7DbyftwD38">▶ Watch the full tutorial on YouTube</a>
 </p>
 
 ### 1. TypeBloom Convert
