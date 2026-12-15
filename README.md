@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="typebloom-logo.png" alt="TypeBloom" width="600">
+  <img src="TypeBloom-OG.webp" alt="TypeBloom — Make your words come alive" width="100%">
 </p>
 
 Creative typography tools for DaVinci Resolve.
@@ -11,6 +12,38 @@ Turn ordinary subtitles into expressive, animated typography. Highlight individu
 Less complexity, more creativity.
 
 **[Download TypeBloom 2.0 — Free](https://www.lenakonstantinidi.com/typebloom)**
+
+---
+
+## See TypeBloom in action
+
+<p align="center">
+  <a href="https://youtu.be/HU1DKiHpPLM">
+    <img src="https://i.ytimg.com/vi/HU1DKiHpPLM/hqdefault.jpg" alt="Watch the TypeBloom presentation video" width="700">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/HU1DKiHpPLM">▶ Watch the presentation on YouTube</a>
+</p>
+
+
+## Before & After
+
+<table>
+  <tr>
+    <th width="50%">Before — Multiple Text+ layers</th>
+    <th width="50%">After — A single TypeBloom title layer</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="Screenshots/typebloom-before.png" alt="Multiple Text+ layers in DaVinci Resolve" width="100%">
+    </td>
+    <td valign="top">
+      <img src="Screenshots/typebloom-after.png" alt="A single TypeBloom title layer" width="100%">
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -33,6 +66,19 @@ Create expressive, animated titles without building complex Fusion compositions 
 
 All within a single native Text+ title clip.
 
+<table>
+  <tr>
+    <th>Text</th>
+    <th>Groups</th>
+    <th>Animation</th>
+  </tr>
+  <tr>
+    <td valign="top"><img src="Screenshots/typebloom-studio-text.png" alt="TypeBloom Studio Text Inspector" width="280"></td>
+    <td valign="top"><img src="Screenshots/typebloom-studio-groups.png" alt="TypeBloom Studio Groups Inspector" width="280"></td>
+    <td valign="top"><img src="Screenshots/typebloom-studio-animation.png" alt="TypeBloom Studio Animation Inspector" width="280"></td>
+  </tr>
+</table>
+
 ## TypeBloom Convert 2.0
 
 ### From subtitles to creative typography.
@@ -49,6 +95,10 @@ Create titles using the default TypeBloom Studio template or your own personalis
 - Create independent, editable TypeBloom titles
 - No AI subscription required
 
+<p align="center">
+  <img src="Screenshots/typebloom-Convert.png" alt="TypeBloom Convert 2.0 in a DaVinci Resolve editing project" width="800">
+</p>
+
 ---
 
 ## Download
@@ -60,9 +110,9 @@ The complete TypeBloom 2.0 package includes:
 - Installation instructions
 - License terms
 
-The complete user guide is available on the official TypeBloom website.
+**[Download TypeBloom 2.0 from the official website](https://www.lenakonstantinidi.com/typebloom)**
 
-[Download from the official TypeBloom website](https://www.lenakonstantinidi.com/typebloom)
+**[Download the TypeBloom User Guide (PDF)](TypeBloom_User_Guide_2.0.pdf)**
 
 ## Installation
 
@@ -96,7 +146,23 @@ Restart DaVinci Resolve.
 
 Launch TypeBloom Convert from Workspace → Scripts → TypeBloom Convert.
 
+---
+
 ## Quick Start Guide
+
+### Video tutorial
+
+Watch the video tutorial for a complete step-by-step demonstration of TypeBloom Convert and TypeBloom Studio.
+
+<p align="center">
+  <a href="https://youtu.be/2bqfIZr_YQY">
+    <img src="https://i.ytimg.com/vi/2bqfIZr_YQY/hqdefault.jpg" alt="TypeBloom for DaVinci Resolve — Step-by-step video tutorial" width="700">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/2bqfIZr_YQY">▶ Watch the full tutorial on YouTube</a>
+</p>
 
 ### 1. TypeBloom Convert
 
@@ -115,6 +181,10 @@ Your original subtitle track remains intact.
 ### 2. Create and reuse your own TypeBloom presets
 
 Create personalised TypeBloom titles and reuse them across your projects.
+
+<p align="center">
+  <img src="Screenshots/typebloom-convert-title-source.png" alt="TypeBloom Convert Title Source options" width="380">
+</p>
 
 1. Add a TypeBloom Studio title to your timeline.
 2. Customise the typography, styling, animations and effects according to your preferences.
@@ -186,22 +256,37 @@ Fine-tune your animations using DaVinci Resolve's native keyframe and curve edit
 
 **All within a single title layer, directly from the Edit Page.**
 
+For more detailed instructions, consult the [TypeBloom User Guide (PDF)](TypeBloom_User_Guide_2.0.pdf).
+
+---
+
 ## Compatibility
 
 TypeBloom Studio 1.0 and TypeBloom Convert 2.0 have been tested together in DaVinci Resolve Studio 21.2.1 on macOS (Apple Silicon).
 
-Compatibility with Windows, the free edition of DaVinci Resolve and other Resolve versions has not yet been verified.
+Compatibility with other operating systems, other Resolve versions and the free edition of DaVinci Resolve has not yet been verified.
 
 ## Known Limitations
 
-- Undo/Redo may not reliably restore Word Group styling. This issue has been reported directly to Blackmagic Design (support ticket #592286534). A resolution has not yet been confirmed.
+### Undo / Redo
+
+Undo/Redo may not reliably restore Word Group styling changes. This behaviour has been reproduced by Blackmagic Design Support and reported to their Product Management team. A resolution has not yet been confirmed.
+
+### Follower Inspector Display
+
+Follower animation values may occasionally fluctuate in the Edit Inspector during render cache processing, without affecting the actual animation or visual output in my tests.
+
+Blackmagic Design Support has reproduced this behaviour, considers it unexpected, and is investigating it further with its Product Management team. A resolution has not yet been confirmed.
+
+### Other limitations
+
 - Follower Opacity may appear twice in the Keyframe Editor, although it is controlled through a single Inspector control.
 - Individual Word Group Glow Softness is not animatable.
+- Custom title conversion is designed for TypeBloom Studio presets. Third-party Fusion titles are not supported.
 - The Styled Text keyframe must remain enabled for Word Groups to function correctly.
 - Apply Styling is required after manually editing the text to update Word Group styling.
-- The Selected Media Pool Title option supports compatible TypeBloom Studio presets, not arbitrary third-party Fusion titles.
 
-Save and back up your project before extensive styling or batch conversions.
+Back up your project before extensive styling changes or batch conversions.
 
 ## Changelog
 
