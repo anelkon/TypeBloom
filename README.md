@@ -19,14 +19,13 @@ Less complexity, more creativity.
 
 <p align="center">
   <a href="https://youtu.be/HU1DKiHpPLM">
-    <img src="https://i.ytimg.com/vi/HU1DKiHpPLM/hqdefault.jpg" alt="Watch the TypeBloom presentation video" width="700">
+    <img src="TypeBloom-OG.webp" alt="Watch the TypeBloom presentation video" width="700">
   </a>
 </p>
 
 <p align="center">
   <a href="https://youtu.be/HU1DKiHpPLM">▶ Watch the presentation on YouTube</a>
 </p>
-
 
 ## Before & After
 
@@ -156,7 +155,7 @@ Watch the video tutorial for a complete step-by-step demonstration of TypeBloom 
 
 <p align="center">
   <a href="https://youtu.be/2bqfIZr_YQY">
-    <img src="https://i.ytimg.com/vi/2bqfIZr_YQY/hqdefault.jpg" alt="TypeBloom for DaVinci Resolve — Step-by-step video tutorial" width="700">
+    <img src="TypeBloom-OG.webp" alt="TypeBloom for DaVinci Resolve — Step-by-step video tutorial" width="700">
   </a>
 </p>
 
