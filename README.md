@@ -154,13 +154,13 @@ Launch TypeBloom Convert from Workspace → Scripts → TypeBloom Convert.
 Watch the video tutorial for a complete step-by-step demonstration of TypeBloom Convert and TypeBloom Studio.
 
 <p align="center">
-  <a href="https://youtu.be/w7DbyftwD38">
+  <a href="https://youtu.be/ouxEBfCTJOw">
     <img src="TypeBloom-OG.webp" alt="TypeBloom for DaVinci Resolve — Step-by-step video tutorial" width="700">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/w7DbyftwD38">▶ Watch the full tutorial on YouTube</a>
+  <a href="https://youtu.be/ouxEBfCTJOw">▶ Watch the full tutorial on YouTube</a>
 </p>
 
 ### 1. TypeBloom Convert
